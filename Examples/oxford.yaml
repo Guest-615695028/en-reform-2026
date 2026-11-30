@@ -28,23 +28,19 @@ beautiful: bewtiful
 beauty: bewty
 become: becum
 behaviour: -behaving
-behind: behînd
+behind: behynd
 being: beïng
 belief: beleef
 believe: beleeve
-below: beloe
 benefit: bennefit
 biology: biöllogy
 blind: bliind
 blonde: blond
 blood: blud
-blow: blo
 body: boddy
 book: bwck
-borrow: borro
 both: boath
 bother: boddher
-bowl: boal
 boyfriend: boyfrend
 bread: bred
 break: brake
@@ -74,8 +70,8 @@ chef: -cwck
 chemical: khemmical
 chemistry: khemmistry
 chief: cheef
-child: chîld
-childhood: chîldhwd
+child: chyld
+childhood: chyldhwd
 cigarette: ciggaret
 citizen: cittizen
 city: citty
@@ -144,6 +140,7 @@ dislike: -hate
 door: dore
 double: dubble
 doubt: dout
+down: doun
 dozen: duzzen
 drama: draama
 early: erly
@@ -179,16 +176,13 @@ family: fammily
 father: faather
 favour: favor
 favourite: faevorite
-fellow: fello
 field: feeld
-find: fînd
+find: fynd
 finger: fingger
 finish: finnish
 flood: flud
 floor: flore
-flow: flo
-flower: flower
-follow: follo
+flower: [flouwer, flower]
 foot: fwt
 football: fwtball
 foreign: forrin
@@ -206,7 +200,7 @@ gather: gaddher
 general: jeneral
 generate: jenerate
 generous: jenerous
-genre: -kînd
+genre: -kynd
 gentle: jentle
 geography: jeögraphy
 ghost: goast
@@ -224,8 +218,6 @@ grandparent: grand-parent
 great: grate
 grey: gray # US
 group: groop
-grow: gro
-growth: groath
 guarantee: garrantee
 guide: gide
 guitar: gittar
@@ -242,7 +234,6 @@ heavily: hevvily
 heavy: hevvy
 height: hight
 holiday: holliday
-hollow: hollo
 homework: home work
 honest: onnest
 [honour,honor]: onnor
@@ -274,8 +265,7 @@ judgement: -jurament
 key: kee
 keyboard: kee board
 kilometre: kilometer
-kind: kînd
-know: kno
+kind: kynd
 knowledge: knolledge
 labour: labor
 laugh: laff
@@ -299,8 +289,6 @@ loose: looce
 # lose: Wrongly pronounced as "looze".
 love: luv
 lovely: luvly
-low: lo
-lower: lower
 machine: makhine
 magazine: maggazene
 magic: madgic
@@ -311,7 +299,7 @@ menu: mennu
 metal: mettal
 method: metthod
 metre: meter
-mild: mîld
+mild: myld
 minute: {[n,v]: minnit}
 model: moddel
 modern: moddern
@@ -328,7 +316,6 @@ movement: moovement
 movie: moovie
 muscle: mussel
 museum: museüm
-narrow: narro
 national: nassional
 neighbour: neighbor
 neighbourhood: neighborhwd
@@ -344,9 +331,6 @@ online: on-line
 only: onely
 orange: orrange
 oven: uvven
-owe: oe
-own: oan
-owner: oaner
 package: -packing
 panel: pannel
 parliament: parlament
@@ -395,7 +379,7 @@ river: rivver
 rough: ruff
 route: roote
 routine: -wont
-row: [ro, row]
+row: [rou, row]
 royal: -regal
 safety: -safeness
 salad: sallad
@@ -412,12 +396,9 @@ seven: sevven
 seventeen: sevventeen
 seventy: sevventy
 shoe: shoo
-show: sho
-shower: shower
+shower: shouwer
 ski: skee
 skiing: skeeïng
-slow: slo
-snow: sno
 soul: soal
 soup: soop
 source: sôrce
@@ -440,16 +421,13 @@ theory: theöry
 thief: theef
 threat: thret
 threaten: thretten
-throw: thro
 today: today
 together: togeddher
-tomorrow: tomorrow
 tongue: tung
 tonight: tonight
 touch: tuch
 tough: tuff
 tour: toor
-towards: to-wards
 travel: travvel
 trouble: trubble
 truth: trueth
@@ -458,7 +436,6 @@ unconscious: inconscious
 underwear: underware
 unfortunately: disfortunately
 unique: -unic
-unknown: unknone
 unnecessary: -innecessary
 unpleasant: -inplacent
 wealth: welth
@@ -468,15 +445,13 @@ weather: weddher
 Wednesday: Wensday
 welcome: welcom
 whole: "'hole"
-wild: wîld
-wildlife: wîld life
-wind: [wind, wînd]
-window: windo
+wild: wyld
+wildlife: wyld life
+wind: [wind, wynd]
 wood: wwd
 wooden: wwdden
 wool: wwl
 wolf: wwlf
-yellow: yello
 youth: yuth
 
 # Oxford 5000
@@ -490,7 +465,7 @@ aesthetic: esthetic
 aide: aid
 albeit: all-be-it
 alliance: -alligance
-allowance: -allowing
+allowance: -allouing
 altogether: all-togeddher
 amateur: -amator
 amend: -emend
@@ -498,19 +473,17 @@ amendment: -emendament
 architectural: arkhitectural
 archive: arkhive
 arguable: -arguble
-arrow: arro
 astonish: astonnish
 autonomy: autonnomy
 ballot: [ball, ball-lot]
 bass: [bace, bass]
 beloved: beluvved
 bias: biäs
-bind: bînd
+bind: bynd
 bizarre: bizar
-blow: blo
-bough: bow
-bow: [bow, bo]
-breakdown: brake-down
+bough: bou
+bow: [bou, bow]
+breakdown: brake-doun
 breakthrough: brake-through
 broadband: braud-band
 broadcaster: brawd-caster
@@ -591,7 +564,7 @@ genuine: jenuine
 gesture: jesture
 gorgeous: gorgeöus
 grief: greef
-grind: grînd
+grind: grynd
 guerrilla: _guerrilla_
 guidance: gidance
 guideline: gide-line
@@ -641,7 +614,7 @@ nonetheless: none the less
 notebook: note bwk
 novel: novvel
 novelist: novvelist
-nowadays: now-adays
+nowadays: nou-a-days
 ongoing: on-goïng
 orchestra: orkhestra
 outlook: outlwk
@@ -649,7 +622,6 @@ output: outpwt
 outrage: -ultrage
 overcome: overcum
 overlook: overlwk
-ownership: oanership
 password: pass word
 pathway: path-way
 peasant: pezzent
@@ -713,7 +685,6 @@ straightforward: straight-forward
 suicide: suïcide
 surveillance: survailance
 sustainable: -sustinible
-swallow: swallo
 taxpayer: tax payer
 technological: tekhnological
 textbook: text-bwck
@@ -746,7 +717,7 @@ whatsoever: what-so-ever
 wholly: "'holy"
 widespread: wide-spred
 widow: widdow
-withdrawal: withdrawïng
+withdrawal: withdrawing
 workforce: work force
 workout: work-out
 workplace: work place
