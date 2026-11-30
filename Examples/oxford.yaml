@@ -28,7 +28,7 @@ beautiful: bewtiful
 beauty: bewty
 become: becum
 behaviour: -behaving
-behind: behynd
+behind: behÿnd
 being: beïng
 belief: beleef
 believe: beleeve
@@ -70,8 +70,8 @@ chef: -cwck
 chemical: khemmical
 chemistry: khemmistry
 chief: cheef
-child: chyld
-childhood: chyldhwd
+child: chÿld
+childhood: chÿldhwd
 cigarette: ciggaret
 citizen: cittizen
 city: citty
@@ -177,7 +177,7 @@ father: faather
 favour: favor
 favourite: faevorite
 field: feeld
-find: fynd
+find: fÿnd
 finger: fingger
 finish: finnish
 flood: flud
@@ -200,7 +200,7 @@ gather: gaddher
 general: jeneral
 generate: jenerate
 generous: jenerous
-genre: -kynd
+genre: -kÿnd
 gentle: jentle
 geography: jeögraphy
 ghost: goast
@@ -265,7 +265,7 @@ judgement: -jurament
 key: kee
 keyboard: kee board
 kilometre: kilometer
-kind: kynd
+kind: kÿnd
 knowledge: knolledge
 labour: labor
 laugh: laff
@@ -299,7 +299,7 @@ menu: mennu
 metal: mettal
 method: metthod
 metre: meter
-mild: myld
+mild: mÿld
 minute: {[n,v]: minnit}
 model: moddel
 modern: moddern
@@ -445,9 +445,9 @@ weather: weddher
 Wednesday: Wensday
 welcome: welcom
 whole: "'hole"
-wild: wyld
-wildlife: wyld life
-wind: [wind, wynd]
+wild: wÿld
+wildlife: wÿld life
+wind: [wind, wÿnd]
 wood: wwd
 wooden: wwdden
 wool: wwl
@@ -479,7 +479,7 @@ ballot: [ball, ball-lot]
 bass: [bace, bass]
 beloved: beluvved
 bias: biäs
-bind: bynd
+bind: bÿnd
 bizarre: bizar
 bough: bou
 bow: [bou, bow]
@@ -564,7 +564,7 @@ genuine: jenuine
 gesture: jesture
 gorgeous: gorgeöus
 grief: greef
-grind: grynd
+grind: grÿnd
 guerrilla: _guerrilla_
 guidance: gidance
 guideline: gide-line
