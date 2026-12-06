@@ -104,7 +104,7 @@ For single letters, uppercase stands for long vocals with lowercase for short on
 |/ð/|(V)th(V), dh
 |/ʒ/|zh, si(V), s(u-), z(u-)
 
-## THE PRINCIPAL RULES OF TSR 2.0
+## The principal rules of TSR 2.0
 1. Magic E rule: accented vocals are usually long in `VCV'`, but short in `VCC|VC$`, as usual in TS:
    - pan / pane, set / scene, snip / snipe, rot / rote, run / rune; ("Magic E")
    - sad / sadist, set / scenic, bit / biter, cut / cute;

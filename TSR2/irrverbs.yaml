@@ -1,19 +1,19 @@
 # Irregular verbs
-be: 
-  present: 
+be:
+  pres:
     I: am
     thou: art
     one: is #=he, she, it
-    we: are #=ye, you, they
+    we: ar #=ye, you, they
     p: beïng
   past:
     I: was
     thou: wast
     one: was
-    we: were
+    we: wer
     p: been
 have:
-  present:
+  pres:
     thou: hast
     one: has
     p: havving
@@ -22,7 +22,7 @@ have:
     thou: hadst
     p: had
 do:
-  present:
+  pres:
     thou: dust
     one: dus
     p: dooïng
@@ -37,3 +37,4 @@ say:
   past:
     I: sed
     thou: sedst
+    p: sed
